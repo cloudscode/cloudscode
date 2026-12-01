@@ -60,13 +60,13 @@
     },
     "volatility": {
       "file_count": 73,
-      "history_path": "volatility/history/2026-11-30/",
-      "latest_date": "2026-11-30",
+      "history_path": "volatility/history/2026-12-01/",
+      "latest_date": "2026-12-01",
       "latest_path": "volatility/latest/",
-      "published_at": "2026-11-30T07:15:34.401215+00:00",
-      "release_id": "df1a7047a76c45b98827bfa6a1979de3"
+      "published_at": "2026-12-01T07:11:13.292452+00:00",
+      "release_id": "40c28f8bd58d4a89bdd406b87ed7ba08"
     }
   },
-  "updated_at": "2026-11-30T07:15:34.401215+00:00",
+  "updated_at": "2026-12-01T07:11:13.292452+00:00",
   "version": 1
 }
