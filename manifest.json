@@ -2,11 +2,11 @@
   "entries": {
     "sector_valuation": {
       "file_count": 25,
-      "latest_date": "sector-static-510-2026-11-27",
+      "latest_date": "sector-static-512-2026-12-01",
       "path": "valuation/sectors/",
-      "published_at": "2026-11-27T14:30:31.862959+00:00",
-      "release_id": "33498ab98b3243299ac235586a651f33",
-      "resource_id": "sector-static-510-2026-11-27"
+      "published_at": "2026-12-01T12:01:57.086989+00:00",
+      "release_id": "96cb602e96b04440abcd409419d16024",
+      "resource_id": "sector-static-512-2026-12-01"
     },
     "sector_valuation_hk": {
       "file_count": 14,
@@ -26,11 +26,11 @@
     },
     "stocksv_daily_ratio": {
       "file_count": 135,
-      "latest_date": "stocksv-daily-ratio-510-2026-11-27",
+      "latest_date": "stocksv-daily-ratio-512-2026-12-01",
       "path": "valuation/stocksv/",
-      "published_at": "2026-11-27T14:24:24.053367+00:00",
-      "release_id": "b864eb9e57cc425487f79624b7ee15e1",
-      "resource_id": "stocksv-daily-ratio-510-2026-11-27"
+      "published_at": "2026-12-01T12:01:57.086989+00:00",
+      "release_id": "96cb602e96b04440abcd409419d16024",
+      "resource_id": "stocksv-daily-ratio-512-2026-12-01"
     }
   },
   "projects": {
@@ -51,12 +51,12 @@
       "release_id": "5844dfcad66e401899dbefcc0220dd3a"
     },
     "valuation": {
-      "file_count": 15,
-      "history_path": "valuation/history/notification-static-510-2026-11-27/",
-      "latest_date": "notification-static-510-2026-11-27",
+      "file_count": 33,
+      "history_path": "valuation/history/notification-static-512-2026-12-01/",
+      "latest_date": "notification-static-512-2026-12-01",
       "latest_path": "valuation/latest/",
-      "published_at": "2026-11-27T14:24:24.053367+00:00",
-      "release_id": "b864eb9e57cc425487f79624b7ee15e1"
+      "published_at": "2026-12-01T12:01:57.086989+00:00",
+      "release_id": "96cb602e96b04440abcd409419d16024"
     },
     "volatility": {
       "file_count": 73,
@@ -67,6 +67,6 @@
       "release_id": "40c28f8bd58d4a89bdd406b87ed7ba08"
     }
   },
-  "updated_at": "2026-12-01T07:11:13.292452+00:00",
+  "updated_at": "2026-12-01T12:01:57.086989+00:00",
   "version": 1
 }
