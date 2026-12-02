@@ -4,8 +4,8 @@
       "file_count": 25,
       "latest_date": "sector-static-513-2026-12-02",
       "path": "valuation/sectors/",
-      "published_at": "2026-12-02T11:32:02.755610+00:00",
-      "release_id": "15ca7f489f574d73ba1d9f9e5c749041",
+      "published_at": "2026-12-02T11:39:13.048335+00:00",
+      "release_id": "099dae458b314c45acab2b7cf4bc003a",
       "resource_id": "sector-static-513-2026-12-02"
     },
     "sector_valuation_hk": {
@@ -67,6 +67,6 @@
       "release_id": "dc68832fb18d4ef68527dff9a6ed0f8d"
     }
   },
-  "updated_at": "2026-12-02T11:32:02.755610+00:00",
+  "updated_at": "2026-12-02T11:39:13.048335+00:00",
   "version": 1
 }
