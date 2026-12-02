@@ -2,11 +2,11 @@
   "entries": {
     "sector_valuation": {
       "file_count": 25,
-      "latest_date": "sector-static-512-2026-12-01",
+      "latest_date": "sector-static-513-2026-12-02",
       "path": "valuation/sectors/",
-      "published_at": "2026-12-01T12:10:22.799538+00:00",
-      "release_id": "cc3aaed5885344fda0e62f447d578cf8",
-      "resource_id": "sector-static-512-2026-12-01"
+      "published_at": "2026-12-02T11:32:02.755610+00:00",
+      "release_id": "15ca7f489f574d73ba1d9f9e5c749041",
+      "resource_id": "sector-static-513-2026-12-02"
     },
     "sector_valuation_hk": {
       "file_count": 14,
@@ -26,11 +26,11 @@
     },
     "stocksv_daily_ratio": {
       "file_count": 135,
-      "latest_date": "stocksv-daily-ratio-512-2026-12-01",
+      "latest_date": "stocksv-daily-ratio-513-2026-12-02",
       "path": "valuation/stocksv/",
-      "published_at": "2026-12-01T12:01:57.086989+00:00",
-      "release_id": "96cb602e96b04440abcd409419d16024",
-      "resource_id": "stocksv-daily-ratio-512-2026-12-01"
+      "published_at": "2026-12-02T11:32:02.755610+00:00",
+      "release_id": "15ca7f489f574d73ba1d9f9e5c749041",
+      "resource_id": "stocksv-daily-ratio-513-2026-12-02"
     }
   },
   "projects": {
@@ -52,11 +52,11 @@
     },
     "valuation": {
       "file_count": 33,
-      "history_path": "valuation/history/notification-static-512-2026-12-01/",
-      "latest_date": "notification-static-512-2026-12-01",
+      "history_path": "valuation/history/notification-static-513-2026-12-02/",
+      "latest_date": "notification-static-513-2026-12-02",
       "latest_path": "valuation/latest/",
-      "published_at": "2026-12-01T12:01:57.086989+00:00",
-      "release_id": "96cb602e96b04440abcd409419d16024"
+      "published_at": "2026-12-02T11:32:02.755610+00:00",
+      "release_id": "15ca7f489f574d73ba1d9f9e5c749041"
     },
     "volatility": {
       "file_count": 73,
@@ -67,6 +67,6 @@
       "release_id": "dc68832fb18d4ef68527dff9a6ed0f8d"
     }
   },
-  "updated_at": "2026-12-02T07:14:55.747129+00:00",
+  "updated_at": "2026-12-02T11:32:02.755610+00:00",
   "version": 1
 }
